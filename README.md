@@ -41,9 +41,9 @@ I build real-time, event-driven systems in healthcare and payments — currently
 
 ## 📝 Writing on Medium
 
+- [Testing Event-Driven Systems: How I Prove a Consumer Is Correct Before Production Does](https://medium.com/@chandradevisetti/testing-event-driven-systems-how-i-prove-a-consumer-is-correct-before-production-does-61f702c75059) — Dec 2026
 - [When Not to Split a Monolith: The Case for Staying Whole](https://medium.com/@dineshdevisetti2000/when-not-to-split-a-monolith-the-case-for-staying-whole-e92277f0bda6) — Dec 2026
 - [React Performance in Data-Heavy Portals: The Fixes That Actually Matter](https://medium.com/@dineshdevisetti2000/react-performance-in-data-heavy-portals-the-fixes-that-actually-matter-863b38e3026b) — Dec 2026
-- [Staying Up to Date as a Senior Engineer: A System, Not a Feed](https://medium.com/@dineshdevisetti2000/staying-up-to-date-as-a-senior-engineer-a-system-not-a-feed-cf4905d8b7ca) — Dec 2026
 - [Event-Driven Architecture Mistakes I Keep Seeing in Production](https://medium.com/@dineshdevisetti2000/event-driven-architecture-mistakes-i-keep-seeing-in-production-2c2e37b34113) — Nov 2026
 - [The Data Engineer's Survival Guide: 7 Real-World Challenges and How to Actually Fix Them](https://medium.com/@dineshdevisetti2000/the-data-engineers-survival-guide-7-real-world-challenges-and-how-to-actually-fix-them-5394989190b4) — May 2026
 - [The Complete Blueprint to RAG Architectures: Types, Trade-offs, and Exactly When to Use Each](https://medium.com/@dineshdevisetti2000/the-complete-blueprint-to-rag-architectures-types-trade-offs-and-exactly-when-to-use-each-a6b41a70a80b) — Mar 2026
