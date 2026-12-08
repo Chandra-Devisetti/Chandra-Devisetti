@@ -41,9 +41,9 @@ I build real-time, event-driven systems in healthcare and payments — currently
 
 ## 📝 Writing on Medium
 
+- [Shipping AI Features in Regulated Systems: Evals, Guardrails, and the Audit Trail That Earns Trust](https://medium.com/@chandradevisetti/shipping-ai-features-in-regulated-systems-evals-guardrails-and-the-audit-trail-that-earns-trust-83c896797aa7) — Dec 2026
 - [API Versioning Without Breaking Clients: The Contract Is the Product](https://medium.com/@chandradevisetti/api-versioning-without-breaking-clients-the-contract-is-the-product-9d696517a9b8) — Dec 2026
 - [Testing Event-Driven Systems: How I Prove a Consumer Is Correct Before Production Does](https://medium.com/@chandradevisetti/testing-event-driven-systems-how-i-prove-a-consumer-is-correct-before-production-does-61f702c75059) — Dec 2026
-- [When Not to Split a Monolith: The Case for Staying Whole](https://medium.com/@dineshdevisetti2000/when-not-to-split-a-monolith-the-case-for-staying-whole-e92277f0bda6) — Dec 2026
 - [Event-Driven Architecture Mistakes I Keep Seeing in Production](https://medium.com/@dineshdevisetti2000/event-driven-architecture-mistakes-i-keep-seeing-in-production-2c2e37b34113) — Nov 2026
 - [The Data Engineer's Survival Guide: 7 Real-World Challenges and How to Actually Fix Them](https://medium.com/@dineshdevisetti2000/the-data-engineers-survival-guide-7-real-world-challenges-and-how-to-actually-fix-them-5394989190b4) — May 2026
 - [The Complete Blueprint to RAG Architectures: Types, Trade-offs, and Exactly When to Use Each](https://medium.com/@dineshdevisetti2000/the-complete-blueprint-to-rag-architectures-types-trade-offs-and-exactly-when-to-use-each-a6b41a70a80b) — Mar 2026
