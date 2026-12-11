@@ -41,9 +41,9 @@ I build real-time, event-driven systems in healthcare and payments — currently
 
 ## 📝 Writing on Medium
 
+- [Postgres Query Performance in Production: The Slow Query Is Rarely the One You Think](https://medium.com/@chandradevisetti/postgres-query-performance-in-production-the-slow-query-is-rarely-the-one-you-think-45e08e7752e6) — Dec 2026
 - [Observability That Actually Finds the Bug](https://medium.com/@chandradevisetti/observability-that-actually-finds-the-bug-a2bcc2bad101) — Dec 2026
 - [FHIR in Practice: Health-Data Integration Without the Hype](https://medium.com/@chandradevisetti/fhir-in-practice-health-data-integration-without-the-hype-02cbb7aeea0a) — Dec 2026
-- [Shipping AI Features in Regulated Systems: Evals, Guardrails, and the Audit Trail That Earns Trust](https://medium.com/@chandradevisetti/shipping-ai-features-in-regulated-systems-evals-guardrails-and-the-audit-trail-that-earns-trust-83c896797aa7) — Dec 2026
 - [Event-Driven Architecture Mistakes I Keep Seeing in Production](https://medium.com/@dineshdevisetti2000/event-driven-architecture-mistakes-i-keep-seeing-in-production-2c2e37b34113) — Nov 2026
 - [The Data Engineer's Survival Guide: 7 Real-World Challenges and How to Actually Fix Them](https://medium.com/@dineshdevisetti2000/the-data-engineers-survival-guide-7-real-world-challenges-and-how-to-actually-fix-them-5394989190b4) — May 2026
 - [The Complete Blueprint to RAG Architectures: Types, Trade-offs, and Exactly When to Use Each](https://medium.com/@dineshdevisetti2000/the-complete-blueprint-to-rag-architectures-types-trade-offs-and-exactly-when-to-use-each-a6b41a70a80b) — Mar 2026
