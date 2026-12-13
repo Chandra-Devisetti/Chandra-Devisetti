@@ -41,9 +41,9 @@ I build real-time, event-driven systems in healthcare and payments — currently
 
 ## 📝 Writing on Medium
 
+- [A CI/CD Pipeline That Catches Real Failures: Gates That Earn Their Keep](https://medium.com/@chandradevisetti/a-ci-cd-pipeline-that-catches-real-failures-gates-that-earn-their-keep-7a0a384f0d39) — Dec 2026
 - [WebSockets and Server-Sent Events in Production: The Reconnect Is the Feature](https://medium.com/@chandradevisetti/websockets-and-server-sent-events-in-production-the-reconnect-is-the-feature-bed8cd657834) — Dec 2026
 - [Postgres Query Performance in Production: The Slow Query Is Rarely the One You Think](https://medium.com/@chandradevisetti/postgres-query-performance-in-production-the-slow-query-is-rarely-the-one-you-think-45e08e7752e6) — Dec 2026
-- [Observability That Actually Finds the Bug](https://medium.com/@chandradevisetti/observability-that-actually-finds-the-bug-a2bcc2bad101) — Dec 2026
 - [Event-Driven Architecture Mistakes I Keep Seeing in Production](https://medium.com/@dineshdevisetti2000/event-driven-architecture-mistakes-i-keep-seeing-in-production-2c2e37b34113) — Nov 2026
 - [The Data Engineer's Survival Guide: 7 Real-World Challenges and How to Actually Fix Them](https://medium.com/@dineshdevisetti2000/the-data-engineers-survival-guide-7-real-world-challenges-and-how-to-actually-fix-them-5394989190b4) — May 2026
 - [The Complete Blueprint to RAG Architectures: Types, Trade-offs, and Exactly When to Use Each](https://medium.com/@dineshdevisetti2000/the-complete-blueprint-to-rag-architectures-types-trade-offs-and-exactly-when-to-use-each-a6b41a70a80b) — Mar 2026
