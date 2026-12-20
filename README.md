@@ -41,9 +41,9 @@ I build real-time, event-driven systems in healthcare and payments — currently
 
 ## 📝 Writing on Medium
 
+- [GraphQL BFFs in Production: You Moved the N+1, You Didn't Remove It](https://medium.com/@chandradevisetti/graphql-bffs-in-production-you-moved-the-n-1-you-didnt-remove-it-328d8cb89553) — Dec 2026
+- [Spring Boot Virtual Threads: Cheap Threads, Expensive Downstreams](https://medium.com/@chandradevisetti/spring-boot-virtual-threads-cheap-threads-expensive-downstreams-0d70d2d7f631) — Dec 2026
 - [Evaluating a RAG System Beyond the Demo: The Eval Set Is the Product](https://medium.com/@chandradevisetti/evaluating-a-rag-system-beyond-the-demo-the-eval-set-is-the-product-40b3e8f51f5c) — Dec 2026
-- [Kafka Schema Evolution: Change the Contract Without Breaking Every Consumer](https://medium.com/@chandradevisetti/kafka-schema-evolution-change-the-contract-without-breaking-every-consumer-3fd33ab2478c) — Dec 2026
-- [On-Call and Incident Response: What Production Actually Teaches](https://medium.com/@chandradevisetti/on-call-and-incident-response-what-production-actually-teaches-b3f430689059) — Dec 2026
 - [Event-Driven Architecture Mistakes I Keep Seeing in Production](https://medium.com/@dineshdevisetti2000/event-driven-architecture-mistakes-i-keep-seeing-in-production-2c2e37b34113) — Nov 2026
 - [The Data Engineer's Survival Guide: 7 Real-World Challenges and How to Actually Fix Them](https://medium.com/@dineshdevisetti2000/the-data-engineers-survival-guide-7-real-world-challenges-and-how-to-actually-fix-them-5394989190b4) — May 2026
 - [The Complete Blueprint to RAG Architectures: Types, Trade-offs, and Exactly When to Use Each](https://medium.com/@dineshdevisetti2000/the-complete-blueprint-to-rag-architectures-types-trade-offs-and-exactly-when-to-use-each-a6b41a70a80b) — Mar 2026
