@@ -41,9 +41,9 @@ I build real-time, event-driven systems in healthcare and payments — currently
 
 ## 📝 Writing on Medium
 
+- [Webhooks That Do Not Lose Events: At-Least-Once Is the Contract](https://medium.com/@chandradevisetti/webhooks-that-do-not-lose-events-at-least-once-is-the-contract-5f5b888fde50) — Dec 2026
 - [MongoDB Schema and Indexing for MERN Apps: Model the Query, Not the Table](https://medium.com/@chandradevisetti/mongodb-schema-and-indexing-for-mern-apps-model-the-query-not-the-table-1d74b1a28f5a) — Dec 2026
 - [Kafka Consumer Lag and Rebalancing: Lag Is a Symptom, Not a Diagnosis](https://medium.com/@chandradevisetti/kafka-consumer-lag-and-rebalancing-lag-is-a-symptom-not-a-diagnosis-c59626c22480) — Dec 2026
-- [Graceful Shutdown and Kubernetes Probes: The Deploy Is Not Done When the New Pod Starts](https://medium.com/@chandradevisetti/graceful-shutdown-and-kubernetes-probes-the-deploy-is-not-done-when-the-new-pod-starts-1d12a594204a) — Dec 2026
 - [Event-Driven Architecture Mistakes I Keep Seeing in Production](https://medium.com/@dineshdevisetti2000/event-driven-architecture-mistakes-i-keep-seeing-in-production-2c2e37b34113) — Nov 2026
 - [The Data Engineer's Survival Guide: 7 Real-World Challenges and How to Actually Fix Them](https://medium.com/@dineshdevisetti2000/the-data-engineers-survival-guide-7-real-world-challenges-and-how-to-actually-fix-them-5394989190b4) — May 2026
 - [The Complete Blueprint to RAG Architectures: Types, Trade-offs, and Exactly When to Use Each](https://medium.com/@dineshdevisetti2000/the-complete-blueprint-to-rag-architectures-types-trade-offs-and-exactly-when-to-use-each-a6b41a70a80b) — Mar 2026
