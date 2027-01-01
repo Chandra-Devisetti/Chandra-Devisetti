@@ -41,9 +41,9 @@ I build real-time, event-driven systems in healthcare and payments — currently
 
 ## 📝 Writing on Medium
 
+- [Secrets Rotation Without Downtime: Overlap Is the Whole Trick](https://medium.com/@chandradevisetti/secrets-rotation-without-downtime-overlap-is-the-whole-trick-9dc66f928c06) — Jan 2027
 - [Terraform Drift: Your Code Is Not Your Infrastructure Until the Plan Is Clean](https://medium.com/@chandradevisetti/terraform-drift-your-code-is-not-your-infrastructure-until-the-plan-is-clean-75cd7317b87c) — Dec 2026
 - [Node.js Event Loop Blocking: One Slow Function Stalls Every Request](https://medium.com/@chandradevisetti/node-js-event-loop-blocking-one-slow-function-stalls-every-request-996eb341d81a) — Dec 2026
-- [LLM Model Routing in Production RAG: Send Easy Questions to Small Models](https://medium.com/@chandradevisetti/llm-model-routing-in-production-rag-send-easy-questions-to-small-models-bc2e58c90d46) — Dec 2026
 - [Event-Driven Architecture Mistakes I Keep Seeing in Production](https://medium.com/@dineshdevisetti2000/event-driven-architecture-mistakes-i-keep-seeing-in-production-2c2e37b34113) — Nov 2026
 - [The Data Engineer's Survival Guide: 7 Real-World Challenges and How to Actually Fix Them](https://medium.com/@dineshdevisetti2000/the-data-engineers-survival-guide-7-real-world-challenges-and-how-to-actually-fix-them-5394989190b4) — May 2026
 - [The Complete Blueprint to RAG Architectures: Types, Trade-offs, and Exactly When to Use Each](https://medium.com/@dineshdevisetti2000/the-complete-blueprint-to-rag-architectures-types-trade-offs-and-exactly-when-to-use-each-a6b41a70a80b) — Mar 2026
